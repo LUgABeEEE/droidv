@@ -8,7 +8,7 @@
 Gradle 出包、包/设备清单、无设备自测。纯 bash（少量 `python3` / `node`），不装东西、不写系统路径、
 不改 `PATH` / rc。
 
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![version](https://img.shields.io/badge/version-0.1.6-informational.svg)](CHANGELOG.md)
 [![shell](https://img.shields.io/badge/shell-bash%204%2B-89e051.svg)](#安装)
 [![node](https://img.shields.io/badge/node-%E2%89%A522-339933.svg)](#安装)
@@ -382,7 +382,7 @@ uiautomator2（等待模型）、mobile-mcp（工具粒度）、adbkit（错误�
 
 ### License 边界
 
-本仓库 **MIT**，且不 vendor 任何 GPL / 自定义许可代码：只 shell out 到独立程序（`adb`、可选 `scrcpy` / `gradlew`），
+本仓库采用 **MIT + NO CLAUDE License (MITNC-1.0)**，且不 vendor 任何 GPL / 自定义许可代码：只 shell out 到独立程序（`adb`、可选 `scrcpy` / `gradlew`），
 属「独立程序聚合」，不触发传染。核对过的同类项目许可：
 
 | 许可 | 项目（举例） | 能否抄代码 |
@@ -390,7 +390,7 @@ uiautomator2（等待模型）、mobile-mcp（工具粒度）、adbkit（错误�
 | GPL-2.0 | Marathon | ❌ 不能（只能读设计 / 独立进程调用） |
 | 自定义非 OSI | Fastbot（Fastbot Revised License） | ❌ 不能（保守按只读处理） |
 | Apache-2.0 | scrcpy、Appium、Maestro、Airtest、STF、Flank、mobile-mcp、pidcat | ✅ 可借鉴；若粘贴片段需保留声明（必要时加 `NOTICE`） |
-| MIT | uiautomator2、DroidBot、droidv 自身 | ✅ 保留版权声明即可 |
+| MIT / MITNC-1.0 | uiautomator2、DroidBot（MIT）；droidv 自身（MITNC-1.0） | ✅ 保留版权声明即可 |
 
 若将来粘贴 Apache-2.0 片段：在仓库根加 `NOTICE`，注明来源文件 + 版权行 + “modified”。
 **不要**把 Marathon 的 jar 打进发布包，也不要 vendor 任何 GPL 代码。
@@ -601,7 +601,7 @@ git clone <repo-url> droidv && cd droidv
 - **All 20 subcommands are implemented** — including `wait-until`, `devices`, `doctor --print-config`
   (they are documented above, not "planned"). Full English README: [README.en.md](README.en.md).
 
-License: MIT © 2026 LUgABeEEE.
+License: MITNC-1.0 © 2026 LUgABeEEE.
 
 ---
 

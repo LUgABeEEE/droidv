@@ -19,7 +19,7 @@
   "homepage": "https://github.com/LUgABeEEE/droidv#readme",
   "bugs": { "url": "https://github.com/LUgABeEEE/droidv/issues" },
   "keywords": ["android", "adb", "cli", "testing", "automation", "webview", "cdp", "uiautomator", "device"],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "publishConfig": { "access": "public" },
   "scripts": { "selftest": "./dv selftest" }
 }

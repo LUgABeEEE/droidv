@@ -9,7 +9,7 @@ screenshots, structured logcat, crash forensics (crash buffer + ANR + tombstones
 snapshots, NNAPI enumeration, Gradle builds, package/device inventories, and a device-free self-test.
 Plain bash (small amounts of `python3` / `node`), no install step, no system paths touched, no `PATH` / rc edits.
 
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![version](https://img.shields.io/badge/version-0.1.3-informational.svg)](CHANGELOG.md)
 [![shell](https://img.shields.io/badge/shell-bash%204%2B-89e051.svg)](#install)
 [![node](https://img.shields.io/badge/node-%E2%89%A522-339933.svg)](#install)
@@ -367,7 +367,7 @@ uiautomator2 (waiting model), mobile-mcp (tool granularity), adbkit (error model
 
 ### License boundaries
 
-This repository is **MIT** and vendors no GPL / custom-licensed code: it only shells out to independent
+This repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** and vendors no GPL / custom-licensed code: it only shells out to independent
 programs (`adb`, optionally `scrcpy` / `gradlew`), which is "aggregation of independent programs" and does not
 trigger copyleft.
 
@@ -376,7 +376,7 @@ trigger copyleft.
 | GPL-2.0 | Marathon | ❌ No (read the design, or call it as a separate process) |
 | Custom, non-OSI | Fastbot (Fastbot Revised License) | ❌ No (treat as read-only) |
 | Apache-2.0 | scrcpy, Appium, Maestro, Airtest, STF, Flank, mobile-mcp, pidcat | ✅ Borrow ideas; if you paste snippets, keep notices (add `NOTICE` if needed) |
-| MIT | uiautomator2, DroidBot, droidv itself | ✅ Keep the copyright notice |
+| MIT / MITNC-1.0 | uiautomator2, DroidBot (MIT); droidv itself (MITNC-1.0) | ✅ Keep the copyright notice |
 
 If an Apache-2.0 snippet is ever pasted in: add a root `NOTICE` with source file + copyright line +
 "modified". Never bundle Marathon's jar, and never vendor GPL code.
@@ -548,4 +548,4 @@ Not "not yet" — decided against, each with a reason (this kills half of all fe
 
 ---
 
-License: MIT © 2026 LUgABeEEE. Contributions: [CONTRIBUTING.md](CONTRIBUTING.md). Changes: [CHANGELOG.md](CHANGELOG.md).
+License: MITNC-1.0 © 2026 LUgABeEEE. Contributions: [CONTRIBUTING.md](CONTRIBUTING.md). Changes: [CHANGELOG.md](CHANGELOG.md).
