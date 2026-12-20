@@ -12,6 +12,7 @@ Gradle 出包、包/设备清单、无设备自测。纯 bash（少量 `python3`
 [![version](https://img.shields.io/badge/version-0.1.6-informational.svg)](CHANGELOG.md)
 [![shell](https://img.shields.io/badge/shell-bash%204%2B-89e051.svg)](#安装)
 [![node](https://img.shields.io/badge/node-%E2%89%A522-339933.svg)](#安装)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 > **真机覆盖由社区补充**，当前每条命令跑到哪一步见[验证状态](#验证状态)；怎么补一条见 [docs/verification.md](docs/verification.md)。
 >
